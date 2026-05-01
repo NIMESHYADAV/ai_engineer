@@ -1,0 +1,80 @@
+# === SECRETS — NEVER COMMIT THESE ===
+.env
+.env.*
+*.env
+secrets.json
+credentials.json
+*_key.txt
+*_secret.txt
+api_keys/
+
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+ENV/
+
+# === JUPYTER (if you ever use notebooks) ===
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# === OS JUNK ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# === EDITORS ===
+.vscode/settings.json
+.idea/
+*.sublime-workspace
+
+# === LARGE MODEL FILES (never commit these) ===
+*.bin
+*.safetensors
+*.gguf
+*.ggml
+*.pt
+*.pth
+*.ckpt
+models/
+weights/
+
+# === VECTOR DB LOCAL DATA (can be reproduced, too large for git) ===
+chroma_db/
+faiss_index/
+*.faiss
+*.index
+vectorstore/
+
+# === LOGS & TEMP ===
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.cache
+
+# === DATA FILES (too large, store in S3/GDrive instead) ===
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.jsonl
+*.pkl
+*.pickle
+
+# EXCEPTION: Small sample/test data files are fine to commit
+# Use: git add data/samples/small_test.csv -f
